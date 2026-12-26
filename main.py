@@ -6,13 +6,15 @@ Pure standard library; no input, no network.
 
 import os
 
-# Exactly 200 characters: ratio, double leavening, rest, heat and the
-# bubble cue, with the whipped white folded in after the rest so its
-# air is not lost while the batter sits.
+# Exactly 200 characters: ratio, double leavening, measured salt and
+# sugar, rest, heat, the bubble cue and a timed second side, with the
+# whipped white folded in after the rest so its air is not lost while
+# the batter sits.
 LINE = (
-    "Stir 200g flour into 250ml buttermilk with 2 tsp baking powder, "
-    "1/2 tsp soda, salt and 1 yolk until lumpy, rest 10 min, fold in "
-    "whipped white, fry in butter on medium heat till bubbles pop, flip once."
+    "Mix 200g flour, 2 tsp baking powder, 1/2 tsp soda, 3g salt, "
+    "12g sugar, 250ml buttermilk + 1 yolk till lumpy; rest 10min, "
+    "fold in whipped white, butter-fry on medium heat till bubbles "
+    "pop, flip, 1 min."
 )
 
 
